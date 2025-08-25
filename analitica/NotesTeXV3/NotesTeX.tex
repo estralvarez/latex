@@ -1,0 +1,438 @@
+\documentclass[10pt]{article}
+\usepackage{NotesTeXV3,lipsum}
+\usepackage[spanish]{babel}
+\usepackage{mhchem}
+%\usepackage{showframe}
+
+\begin{document}
+	\title{{Análisis Quimico}\\{\normalsize{\itshape Herramientas Básicas para el Aprendizaje}}}
+	\maketitle
+	\newpage
+	\pagestyle{fancynotes}
+	\part*{Introducción}
+	\newpage
+	\part{Fundamentos}
+	\section{Definición del Análisis Químico}
+	El \textbf{análisis químico} es el conjunto de métodos y técnicas utilizados para identificar la composición de una sustancia (análisis cualitativo) y para determinar la cantidad de cada uno los sus componentes que la forman (análisis cuantitativo).
+	\begin{itemize}
+		\item \textbf{Análisis Cualitativo}: permite establecer que sustancias o iones están presentes en una muestra.
+		\item \textbf{Análisis Cuantitativo}: busca determinar con exactitud la cantidad o concentración de los analitos presentes, empleando métodos gravimétricos, volumétricos, entre otros.
+	\end{itemize}
+	En la química analítica, el análisis químico constituye la base para validar resultados experimentales y establecer relaciones confiables entre concentración y respuesta analítica.
+	Todas las ramas de la química se fundamentan sobre las ideas y técnicas de la química analítica, a su vez esta se nutre de los conocimientos matemáticos y la habilidad del analista para aplicarlos.
+	\section{Concentraciones Físicas}
+	Las concentraciones físicas expresan la proporción de soluto en una disolución respecto a parámetros físicos medibles, como masa o volumen. Se utilizan ampliamente en laboratorios por su sencillez. Entre las principales formas tenemos:
+	\begin{definition}
+		\begin{itemize}
+			\item \textbf{Porcentaje en masa (\% m/m)}:\\
+				\begin{equation}
+					\% m/m = \frac{\text{masa de soluto}}{\text{masa de disolucion}} \times 100
+				\end{equation}
+			\item \textbf{Porcentaje en volumen (\% v/v)}:\\
+			\begin{equation}
+				\% m/v = \frac{\text{volumen de soluto}}{\text{volumen de disolucion}} \times 100
+			\end{equation}
+			\item \textbf{Porcentaje en masa/volumen (\% m/v)}:\\
+			\begin{equation}
+				\% m/v = \frac{\text{masa de soluto (g)}}{\text{volumen de disolucion (mL)}} \times 100
+				\label{eq:eq3}
+			\end{equation}
+			\item \textbf{Partes por millón (ppm)}:\marginnote{La notación en \textit{partes por millón} se utiliza a menudo para describir soluciones diluidas en química.}
+			\begin{equation}
+				\% m/v = \frac{\text{mg soluto}}{\text{L de disolucion}}
+			\end{equation} 
+		\end{itemize}
+	\end{definition}
+	\section{Concentraciones Químicas}
+	Las concentraciones químicas relacionan la cantidad de sustancia (en moles) con el volumen de la disolución. Son fundamentales para cálculos estequiométricos y métodos analíticos:
+	\begin{definition}
+		\begin{itemize}
+			\item \textbf{Molaridad (M)}:\marginnote{El \textit{Numero de moles} (n) viene dado por el cociente entre la masa y el peso molecular de la sustancia.}
+				\begin{equation}
+					\text{M} = \frac{\text{moles de soluto (mol)}}{\text{Litros de disolucion (L)}}
+					\label{eq:eq4}
+				\end{equation}
+			\item \textbf{Molalidad (m)}:\\
+				\begin{equation}
+					\text{m} = \frac{\text{moles de soluto (mol)}}{\text{Kilogramos de disolucion (Kg)}}
+				\end{equation}
+			\item \textbf{Normalidad (N)}:\marginnote{El \textit{Peso Equivalente} (PE) tiene diferentes definiciones dependiendo del sistema químico estudiado.}
+			\begin{equation} 
+				\text{N} = \frac{\text{eq-g de soluto (eq-g)}}{\text{Litros de disolucion (L)}} =
+				\frac{\text{masa de soluto (g)}}{\text{PE} \times \text{Litros de disolucion (L)}} 
+			\end{equation}
+			\begin{multicols}{2}
+				\begin{center}
+					\textbf{PE para ácidos y bases}:
+					\begin{equation*}
+						\text{PE} = \frac{\text{Peso Molecular (g/mol)}}{\text{Num } \ce{H^+} \text{ o }\ce{OH^-}}
+					\end{equation*}
+					\textbf{PE para redox}:
+					\begin{equation*}
+						\text{PE} = \frac{\text{Peso Molecular (g/mol)}}{\text{Num } e^- \text{ Oxd. o Red.}}
+					\end{equation*}
+				\end{center}
+			\end{multicols}
+		\end{itemize}
+		Como convención llámenos al denominador de estas dos ultimas ecuaciones \textit{Parámetro de Carga} $ \left( \theta \right) $.
+	\end{definition}
+	Estas definiciones no son las únicas que podremos encontrar en el camino del análisis químico, pero son básicas para desarrollar más adelante otras formulas o factores de interés para el calculo. Veamos algunas aplicaciones de las mismas.
+	\begin{example}
+		\textbf{1. Preparación de una disolución a partir de un sólido}.\\\\
+		Un analista desea preparar 250 mL de una disolución de \ce{NaCl} al 30\% m/v para pruebas de conductividad. Calcular la masa de soluto necesaria y expresar también la concentración en forma de molaridad.\\\\
+		\underline{\textbf{Solución}}.
+		La habilidad mas importante para resolver un problema de química analítica es la \textbf{comprensión lectora}, muchas veces los enunciados de los problemas suelen ser largos y llenos de información numérica y teórica. Por ello es importante interpretar y analizar correctamente datos que se nos presentan.\\\\
+		Por definición \ref{eq:eq3}:\\\\
+		\begin{equation*}
+			30\% = \frac{30\text{ g }\ce{NaCl}}{100\text{ mL de disolución}}
+		\end{equation*}
+		Entonces para 250 mL:
+		\begin{equation*}
+			m = \frac{30\text{ g }\ce{NaCl}}{100\text{ mL de disolución}}\times250\text{ mL} = 75\text{ g de }\ce{NaCl}
+		\end{equation*}
+		Los moles de \ce{NaCl}:
+		\begin{equation*}
+			n = \frac{75\text{ g de NaCl}}{58,44 \text{ g/mol}} = 1.2833\text{ mol}
+		\end{equation*}
+		Por lo tanto la molaridad \ref{eq:eq4}:
+		\begin{equation*}
+			M = \frac{1.2833\text{ mol de NaCl}}{0.25\text{ L disolución}} = 5.1332 \text{ M de} \ce{NaCl}
+		\end{equation*}
+	\end{example}
+		Es muy común que los problemas de la química analítica estén relacionados con alguna técnica o método de cuantificación, como por ejemplo la determinación de la pureza.
+	\begin{example}
+		\textbf{2. Determinación de la pureza del \ce{BaCl2}$\cdot$\ce{2H2O}}.\\\\
+		Una muestra impura de \ce{BaCl2}$\cdot$\ce{2H2O} se valora con una disolución patrón de sulfato (por ejemplo, \ce{Na2SO4}. La masa de muestra impura es m = 0,8650 g y esta se titula gastándose 32,75 mL de disolución 0,2 N de \ce{Na2SO4}. Calcule la pureza del \ce{BaCl2}$\cdot$\ce{2H2O}, si la reacción es: \marginnote{La \textbf{pureza} suele ser expresada en términos de porcentaje,  se define como el grado en que una sustancia está libre de otras sustancias que no pertenecen a su composición. \textbf{No es directamente} una forma de concentración, aunque si puede afectar la concentración de la sustancia deseada en una muestra}
+		\begin{center}
+			\ce{Ba^{2+} + SO4^{2-} -> BaSO4 v}
+		\end{center}
+		\underline{\textbf{Solución}}.
+		Para este problema probemos trabajar usando \textbf{miliequivalentes} (meq) ya que la concentración dada viene en términos de normalidad.
+		\begin{equation*}
+			\text{meq }\ce{SO4^2-}= N \times V (mL) = (0.2\text{ eq/L})(32.75\text{ mL}) = 6.55\text{ meq } \ce{SO4^2-}
+		\end{equation*}
+		Por estequiometría meq \ce{Ba^{2+}} = meq \ce{SO4^{2-}} = 6,55 meq, sabiendo que el parámetro de carga para esta reacción es igual a 2 y la peso molecular del compuesto es 244,2636 g/mol, la masa pura de \ce{BaCl2}$\cdot$\ce{2H2O} sera:
+		\begin{equation*}
+			m_{pura} = meq \times \frac{PE}{\theta} \times \left(\frac{1 \text{ g}}{1000 \text{ mg}}\right)
+		\end{equation*}
+		\begin{equation*}
+			m_{pura} = 6.55\text{ meq } \ce{Ba^2+} \times \frac{244.2636\text{ g/mol }\ce{BaCl2}\cdot\ce{2H2O}}{2\text{ eq } \ce{Ba^2+}} \times \left(\frac{1 \text{ g}}{1000 \text{ mg}}\right) = 0.7999\text{ g}
+		\end{equation*}
+		Entonces la pureza es:
+		\begin{equation*}
+			\% P = \frac{\text{masa impura}}{\text{masa puro}}\times 100
+		\end{equation*}
+		\begin{equation*}
+			\% P  = \frac{0.7999 \text{ g}}{0.8650\text{ g}}\times 100 = 92.48\%
+		\end{equation*}
+	\end{example}
+	En ocasiones es conveniente realizar paso a paso los problemas propuestos, sin embargo, con la practica y la necesidad de obtener un resultado rápido y confiable es útil recurrir a los factores de conversión.
+	\section{Factores de Conversión}
+	En química, un \textbf{factor de conversión} es una fracción que relaciona dos cantidades equivalentes de diferentes unidades, permitiendo la conversión de una unidad a otra.\\\\
+	Es un método de conversión que se basa en multiplicar por una o varias fracciones en las que el numerador y el denominador son cantidades iguales expresadas en unidades de medida distintas, de tal manera, que cada fracción equivale a la unidad.\\\\
+	En química analítica se emplea con frecuencia el método de factores de conversión (o “factores de proporcionalidad”), que consiste en expresar las relaciones estequiométricas y de equivalencia en forma de factores multiplicativos que permiten pasar directamente de una magnitud medida a la deseada.\\\\
+	Una \textbf{ecuación química balanceada} puede ser utilizada para obtener factores de conversión que permitan relacionar cualquier par de compuestos, en términos de moles o moléculas, facilitando así el cálculo estequiométrico.
+	\begin{example}
+		\textbf{3. Cantidad en moles de óxido de hierro (III) y de dióxido de azufre}.\\\\
+		A continuación se presenta una ecuación balanceada que representa la reacción entre el sulfuro	de hierro (II) y el oxígeno:
+		\begin{center}
+			\ce{4FeS v + 7 O2 ^ -> 2 Fe2O3 v + 4SO2 ^}
+		\end{center}
+		Utilizando la ecuación balanceada determine la cantidad en moles de óxido de hierro (III) y de dióxido de azufre que se obtendrán por la reacción de 20,0 mol de \ce{FeS} con un exceso de oxígeno.\\\\
+		\textbf{\underline{Solución}}.
+		A partir de la \textbf{ecuación balanceada}, se establecen los factores de conversión en forma de fracción para relacionar (en moles) sulfuro de hierro (II) con óxido de hierro (III) y con dióxido de azufre.
+		\begin{multicols}{4}
+				\noindent
+				\begin{equation*}
+					\frac{2\text{ mol } \ce{Fe2O3}}{4\text{ mol } \ce{FeS}}
+				\end{equation*}
+				\begin{equation*}
+					\frac{4\text{ mol } \ce{FeS}}{2\text{ mol } \ce{Fe2O3}}
+				\end{equation*}
+				\begin{equation*}
+					\frac{4\text{ mol } \ce{SO2}}{4\text{ mol } \ce{FeS}}
+				\end{equation*}
+				\begin{equation*}
+					\frac{4\text{ mol } \ce{FeS}}{4\text{ mol } \ce{SO2}}
+				\end{equation*}
+		\end{multicols}
+		De las cuatro factores solo dos nos son útiles para obtener el resultado requerido:
+		\begin{equation*}
+			20\text{ mol } \ce{FeS } = \frac{2\text{ mol } \ce{Fe2O3}}{4\text{ mol } \ce{FeS}} = 10\text{ mol } \ce{Fe2O3}
+		\end{equation*}
+		\begin{equation*}
+			20\text{ mol } \ce{FeS } = \frac{4\text{ mol } \ce{SO2}}{4\text{ mol } \ce{FeS}} = 20\text{ mol } \ce{SO2}
+		\end{equation*}
+	\end{example}
+	La gran ventaja de este método es que evita cálculos intermedios y reduce errores: basta con identificar correctamente las unidades de entrada y salida, y aplicar el factor correspondiente.
+	En particular, en análisis gravimétrico, se utiliza el \textbf{factor gravimétrico} (FG), definido como:
+	\begin{definition}
+		\begin{equation}
+			\text{FG} = \frac{a}{A}\frac{\text{PM de la especie buscada}}{\text{PM del compuesto pesado}}
+			\label{eq:eq5}
+		\end{equation}
+		Donde:
+		\begin{itemize}
+			\item a = Coef. Estequiométrico del compuesto deseado.
+			\item A = Coef. Estequiométrico del compuesto de partida.
+		\end{itemize}
+	\end{definition}
+	La a utilidad del \textbf{FG} sale a relucir cuando los problemas se vuelven mas complejos y es necesario también el uso de las matemáticas para resolverlo. Vemos como a medida que se vuelven mas complejos los problemas el uso de factores de conversión se hace necesario.
+	\begin{example}
+		\textbf{4. La masa de silicato de sodio que reacciona con ácido fluorhídrico}.\\\\
+		El ácido fluorhídrico en solución no se puede guardar en recipientes de vidrio debido a que
+		reacciona con algunos componentes del envase, como el silicato de sodio \ce{Na2SiO3}. La ecuación balanceada que representa la reacción es:
+		\begin{center}
+			\ce{Na2SiO3 v + 8HF -> 2 H2SiF6 + 2NaF + 3H2O}
+		\end{center}
+		¿Qué masa de silicato de sodio reaccionará exactamente con 20,00 g de ácido fluorhídrico?
+		(Las masa molares son: \ce{Na2SiO3} = 122,1 g/mol y \ce{HF} = 20,0 g/mol).\\\\
+		\marginnote{En la química analítica los problemas \textit{clasicamente} vienen con una anécdota debido a que los problemas tiende a ser situaciones que ocurren experimentalmente en la vida real.}
+		\textbf{\underline{Solución}}. Este problema \textit{clásico} se resuelve primero obteniendo los moles de \ce{Na2SiO3} a partir de la masa de \ce{HF} dada usando el \textbf{FG}:
+		\begin{equation*}
+			20.0 \text{ g } \ce{HF} \times \frac{1\text{ mol }\ce{HF}}{20.0 \text{ g } \ce{HF}} = 1.0\text{ mol } \ce{HF}
+		\end{equation*}
+		Ahora utilizando la ecuación balanceada se obtienen los moles de \ce{Na2SiO3}:
+		\begin{equation*}
+			1.0\text{ mol } \ce{HF} \times \frac{1\text{ mol } \ce{Na2SiO3}}{8\text{ mol } \ce{HF}} = 0.125\text{ mol } \ce{Na2SiO3}
+		\end{equation*}
+		Por ultimo convertimos los moles de \ce{Na2SiO3} a gramos:
+		\begin{equation*}
+			0.125\text{ mol } \ce{Na2SiO3} \times \frac{122.1\text{ g } \ce{Na2SiO3}}{1\text{ mol } \ce{Na2SiO3}} = 15,26\text{ g } \ce{Na2SiO3}
+		\end{equation*}
+		Los tres pasos anteriores se podrían calcular fácilmente en uno solo, por medio de un \textbf{factor de conversión}:
+		\begin{equation*}
+			20.0 \text{ g } \ce{HF} \times \frac{1\text{ mol }\ce{HF}}{20.0 \text{ g } \ce{HF}}
+			\times \frac{1\text{ mol } \ce{Na2SiO3}}{8\text{ mol } \ce{HF}}
+			\times \frac{122.1\text{ g } \ce{Na2SiO3}}{1\text{ mol } \ce{Na2SiO3}} = 15,26\text{ g } \ce{Na2SiO3}			
+		\end{equation*}
+		Este factor puede simplificarse mucho más, lo suficiente como para parecerse a la ecuación. \ref{eq:eq5}:
+		\begin{equation*}
+			20.0 \text{ g } \ce{HF} \times \frac{1\text{ mol } \ce{Na2SiO3}}{8\text{ mol } \ce{HF}} \times \frac{122.1\text{ g } \ce{Na2SiO3}}{20.0 \text{ g } \ce{HF}} = 15,26\text{ g } \ce{Na2SiO3}
+		\end{equation*}
+	\end{example}
+	El \textbf{FG} puede ser usado en diferentes caso:
+	\begin{itemize}
+		\item Cuando no se	tiene la ecuación química completa y se desea relacionar dos compuestos que	tienen un elemento en común. Por ejemplo \ce{NaCl -> AgCl}, siendo el \ce{Cl} el compuesto en común.
+		\item Cuando se necesita estimar la pureza de muestras impuras. Por ejemplo la formación de óxidos a partir de iones solubles.
+		\item Cuando se tiene una mezcla de dos o mas de compuestos. Por ejemplo el análisis de sales.
+	\end{itemize}
+	Antes seguir avanzando tengamos en cuenta los siguientes factores que se pueden convertir en ecuaciones generalizadas para cierto tipo de problemas.
+	\begin{definition}
+		Para una muestra individual.
+		\begin{equation}
+			\% X \text{ en la muestra } = \frac{\text{g de } Y \text{ pesados}\times \text{FG}}{\text{g de la muestra}} \times 100
+		\end{equation}
+		Factor cuando existe cambios en el peso.
+		\begin{equation}
+			\% X \text{ en la muestra } = \frac{\text{g perdidos}\times \text{FG}}{\text{g de la muestra}} \times 100
+		\end{equation}
+		Para un átomo con otro átomo común entre ellos.
+		\begin{center}
+			\ce{AX + Y -> AY + X}
+		\end{center}
+		\begin{equation}
+			\% X \text{ en la muestra } = \frac{\text{g perdidos}\times \text{FG}}{\text{g de la muestra}} \times 100
+		\end{equation}
+		Para una muestra seca, en términos de porcentaje.
+		\begin{equation}
+			\% X \text{ muestra original} = \frac{\% X \text{  muestra seca}\times \left(100-\% \text{ muestra perdida} \right) }{\text{100}}
+		\end{equation}
+		\begin{equation}
+			\% X \text{ muestra seca} = \frac{\% X \text{  muestra original}\times 100}{\% X \text{  muestra seca}\times \left(100-\% \text{ muestra perdida} \right) }
+		\end{equation}
+		Para una mezcla y el método indirecto.
+		\begin{equation}
+			X + Y = g \text{ de la muestra original}
+		\end{equation}
+	\end{definition}
+		Estas ecuaciones pueden tomarse como generales siempre y cuando se usen en los casos adecuados y bajo la manipulación matemática correcta. Para condensar el conocimiento de este capitulo reforcemos lo aprendido con un ejemplo integrador.
+	\begin{lemma}
+		En el laboratorio de química analítica, se analiza una muestra sólida que pesa 0,8000 g y contiene SOLAMENTE cloruro de sodio y cloruro de potasio. Se disuelve en agua y se le agrega un exceso de nitrato de plata, con lo cual se obtiene un precipitado de	cloruro de plata que pesó 1,7498 g. Determine la composición (en porcentaje de cloruro de sodio y
+		porcentaje de cloruro de potasio) de la muestra original.\\\\
+		\textbf{\textit{Solución}}. Las reacciones químicas que ocurren son:
+		\begin{center}
+			\ce{NaCl + AgNO3 -> AgCl v + NaNO3}\\
+			\ce{KCl + AgNO3 -> AgCl v + KNO3}
+		\end{center}
+		La masa de \ce{AgCl} obtenida es la suma de la obtenida en cada reacción:
+		\begin{equation*}
+			\text{m} \ce{AgCl}_1 + \text{m} \ce{AgCl}_2 = 1,7498\text{ g de } \ce{AgCl}
+		\end{equation*}
+		Mientras que la masa de las sales en la muestra original se define como:
+		\begin{equation*}
+			\text{m} \ce{NaCl} + \text{m} \ce{KCl} = 0.8000\text{ g de muestra}
+		\end{equation*}
+		Bajo este sistema se tienen 2 ecuaciones y 4 incógnitas que podemos redefinir de la siguiente manera:
+		\begin{itemize}
+			\begin{multicols}{2}
+				\item m \ce{NaCl} = x
+				\item m \ce{KCl} = y
+				\item m \ce{AgCl}$_1$ = z
+				\item m \ce{AgCl}$ _2$ = w
+			\end{multicols}
+		\end{itemize}
+		Quedando entonces el sistema de ecuaciones como:
+		\begin{equation*}
+			\left\lbrace
+				\begin{alignedat}{2}
+					ec_1: x & +{} &  y  = 0.8000 \\
+					ec_2: z & +{} &  w  = 1.7498
+				\end{alignedat}
+			\right. 
+		\end{equation*}
+		Para poder resolver el sistema de ecuaciones, se necesitan al menos dos ecuaciones adicionales, las cuales	se pueden obtener de las expresiones de los factores gravimétricos:
+		\begin{equation*}
+			ec_3: m\ce{NaCl} \times \textbf{FG}_1 = m\ce{AgCl}_1 = z
+		\end{equation*}
+		\begin{equation*}
+			ec_4: m\ce{KCl} \times \textbf{FG}_2 = m\ce{AgCl}_2 = w
+		\end{equation*}
+		Si sustituimos en el segundo sistema queda de la siguiente manera:
+		\begin{equation*}
+			ec_3: \left( \frac{1}{1} \times \frac{143.35\text{ g/mol } \ce{AgCl}}{58.45\text{ g/mol } \ce{NaCl}}\right)x  = 2.4525x = z
+		\end{equation*}
+		\begin{equation*}
+			ec_4: \left( \frac{1}{1} \times \frac{143.35\text{ g/mol } \ce{AgCl}}{74.55\text{ g/mol } \ce{KCl}}\right)y  = 1.9228y = w
+		\end{equation*}
+		Al sustituir en el primer sistema de ecuaciones queda como:
+		\begin{equation*}
+			\left\lbrace
+			\begin{alignedat}{2}
+				ec_1: x & +{} &  y  = 0.8000 \\
+				ec_2: 2.4525x & +{} &  1.9228y = 1.7498
+			\end{alignedat}
+			\right. 
+		\end{equation*}
+		De esta manera podemos despejar una de las variables, en este caso la x para obtener una solución:
+		\begin{equation*}
+			\left\lbrace
+			\begin{alignedat}{2}
+				ec_1: x & +{} &  y  = 0.8000 => y = 0.8000 - x\\
+				ec_2: 2.4525x & +{} &  1.9228\left( 0.8000 - x\right)  = 1.7498
+			\end{alignedat}
+			\right. 
+		\end{equation*}
+		La solucion de la $ec_2$ queda como:
+		\marginnote{Observe que el método matemático usado para la resolver la ecuación es un metodo de sustitución, sin embargo puede usar los distintos métodos para resolver ecuaciones lineales.}
+		\begin{gather*}
+			2.4525x -1.9228x + 1.5382  = 1.7498\\
+			0.5297x + 1.5382  = 1.7498\\
+			0.5297x = 1.7498\\
+			x = \frac{0.2118}{0.5297}\\
+			x = 0.3998
+		\end{gather*}
+		Al sustituir el valor de x en la $ec_1$, se obtiene el valor de y:
+		\begin{gather*}
+			y = 0.8000 - x\\
+			y = 0.8000 - 03998\\
+			y = 0.4001
+		\end{gather*}
+		Con esto podemos finalmente obtener los porcentajes de cada especie en la muestra:
+		\begin{gather*}
+			\%\ce{NaCl} = \frac{0.3998\text{ g } de \ce{NaCl}}{0.8000\text{ g de muestra}}\times 100
+			= 49.975\% \ce{NaCl}\\\\
+			\%\ce{KCl} = \frac{0.4001\text{ g } de \ce{KCl}}{0.8000\text{ g de muestra}}\times 100
+			= 50.012\% \ce{KCl}
+		\end{gather*}
+	\end{lemma}
+	Este problema es un típico ejemplo del uso de las matemáticas en la química analítica, existen variaciones de este arquetipo, sobre todo en el análisis volumétrico y en las técnicas gravimétricas los cuales exploraremos mas adelante.\\\\
+	\newpage
+	\section{Evaluación del Capitulo}
+	\begin{center}
+		\Large\textbf{Tema: Determinaciones Gravimétricas} \\
+	\end{center}
+		
+	\noindent\textbf{Instrucciones:}
+	\begin{itemize}
+		\item Justifique cada paso de sus cálculos.
+		\item Escriba las ecuaciones balanceadas.
+		\item Exprese los resultados con las unidades correctas.
+		\item Reporte la incertidumbre final considerando la propagación de errores.
+		\item Use hasta cuatro (4) cifras significativas.
+	\end{itemize}
+	
+	
+	\vspace{0.4cm}
+	
+	
+	% ------------------ Problema 1 -----------------
+	\noindent\textbf{Problema 1. Níquel en monedas: precipitación como dimetilglioximato} \\
+	Las monedas venezolanas están fabricadas con una aleación de acero chapeado al 6\% de níquel. El bajo contenido de níquel en las monedas es para evitar que sean fundidas y se use el níquel para otros fines.\\\\
+	En un laboratorio se analiza una moneda de 20 bolívares que pesa \(4,3000\,\text{g}\). Luego de disolverla, se precipita el níquel con dimetilglioxima, obteniéndose \(1,1080\,\text{g}\) de un precipitado de Ni(C$_4$H$_7$O$_2$N$_2$)$_2$.
+	
+	
+	\begin{enumerate}
+		\item[a)] ¿Qué porcentaje de níquel contenía la moneda analizada?
+		\item[b)] Si la composición de la moneda de 50 bolívares fuese idéntica, ¿qué cantidad de precipitado de Ni(DMG)$_2$ se obtendría a partir de una moneda de 6,6000 g?
+	\end{enumerate}
+	
+	
+	\textit{Datos:} $M_{\text{Ni}}=58.6934\,\text{g mol}^{-1}$, $M_{\text{Ni(DMG)}_2}=288.915\,\text{g mol}^{-1}$. \\\\
+	\textit{Sugerencia:} use el factor gravimétrico $\textbf{FG} = M_{Ni}/M_{Ni(DMG)_2}$.
+	
+	
+	\vspace{0.4cm}
+	
+	
+	% ------------------ Problema 2 -----------------
+	\noindent\textbf{Problema 2. Determinación gravimétrica de calcio} \\
+	Se realiza un análisis gravimétrico del contenido de calcio en una solución nutritiva. Se toma una alícuota de \(25,00\,\text{mL}\) de la solución inicial y se precipita el calcio como oxalato de calcio monohidratado (CaC$_2$O$_4\cdot$H$_2$O), que luego se calcina a CaO.\\\\
+	El procedimiento se realiza por triplicado, obteniéndose masas de CaO:
+	\begin{gather*}
+		0,2140\,\text{g} \pm 0,0010\\
+		0,2095\,\text{g} \pm 0,0010\\
+		0,2125\,\text{g} \pm 0,0010
+	\end{gather*}
+	
+	\begin{enumerate}
+		\item[a)] Determine el porcentaje de calcio presente en la solución, referido al volumen inicial de la alícuota.
+		\item[b)] Calcule el promedio, la desviación estándar y la incertidumbre combinada.
+		\item[c)] Discuta brevemente por qué en gravimetría también es válido plantear problemas partiendo de volúmenes.
+	\end{enumerate}
+	
+	
+	\vspace{0.4cm}
+	
+	
+	% ------------------ Problema 3 -----------------
+	\noindent\textbf{Problema 3. Análisis de mezcla en una sal} \\
+	El carbonato de magnesio se utiliza junto con el cloruro de sodio en la sal de cocina a fin de evitar los grumos y lograr que la sal salga más fácilmente del salero. Si el carbonato de magnesio se somete a calentamiento fuerte, se descompone formando óxido de magnesio y dióxido de carbono.\\\\
+	Suponga que tiene una mezcla que contiene únicamente carbonato de 	magnesio y óxido de magnesio, cuya masa es 1,598 g. Al calentar fuertemente la mezcla se obtuvo un sólido blanco que pesó 1,294 g.
+	\begin{enumerate}
+		\item[a)] Determine la composición de la mezcla.
+		\item[b)] Determine el \% de magnesio total en la mezcla.
+	\end{enumerate}
+	
+	\noindent\textbf{Problema 4. Análisis de una sal compleja.} \\
+	Una muestra de alumbre: (\ce{KAl(SO4)2}$\cdot$ \ce{12 H2O}) contiene sólo impurezas inertes y pesa 1,4210 g. Al analizarla por un método adecuado se obtiene un precipitado de hidróxido de aluminio que se calcina hasta obtener 0,14101 g de óxido de aluminio puro.\\\\
+	Determine:
+	\begin{enumerate}
+		\item[a)] Porcentaje de pureza de la muestra original.
+		\item[b)] Porcentaje de azufre en la muestra original.
+		\item[c)] Porcentaje de agua de hidratación de la muestra.
+	\end{enumerate}
+	
+	
+	\vspace{0.4cm}
+	
+	
+	% ------------------ Parte B -----------------
+	\noindent\textbf{Parte B. Pregunta Teórica} \\
+	Elabore un cuadro resumen con al menos cinco metales y los agentes precipitantes más comunes utilizados en gravimetría (ej. Cl$^-$, SO$_4^{2-}$, DMG, NH$_3$, etc.). Incluya la fórmula del precipitado y un comentario sobre su solubilidad.
+	
+	
+	\vspace{0.4cm}
+	
+	
+	% ------------------ Parte C -----------------
+	\noindent\textbf{Parte C. Pregunta Especial} \\
+	Durante una determinación gravimétrica de cloruros como AgCl, un estudiante nota que su precipitado presenta un color violáceo tras la exposición a la luz.
+	
+	
+	\begin{enumerate}
+		\item[a)] Explique cuál es el fenómeno responsable de este cambio de color.
+		\item[b)] ¿Cómo afecta esto al resultado final del análisis?
+		\item[c)] ¿Qué medidas preventivas deben tomarse en el laboratorio para evitar este error sistemático?
+	\end{enumerate}
+\end{document}
